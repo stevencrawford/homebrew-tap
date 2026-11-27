@@ -4,11 +4,11 @@ class Omnivue < Formula
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/stevencrawford/omnivue/releases/download/v0.3.1/omnivue_darwin_arm64.zip"
-    sha256 "0e5cd550db5004580169ebba60075036af092229f7a03c3d1c4e12eb97129e24"
+    url "https://github.com/stevencrawford/omnivue/releases/download/v0.3.2/omnivue_darwin_arm64.zip"
+    sha256 "ff6a9ebcba33c0e30ac3aee70b6b5fc8b8fb12ca2ef847248532d3ebf51bb53c"
   else
-    url "https://github.com/stevencrawford/omnivue/releases/download/v0.3.1/omnivue_darwin_amd64.zip"
-    sha256 "b3d50c3fb2d66eb12b017b0576adda060185426eb95515d8ec1ce305f4e424de"
+    url "https://github.com/stevencrawford/omnivue/releases/download/v0.3.2/omnivue_darwin_amd64.zip"
+    sha256 "346e81fd2a827a7deb97d39b2ceaae2d7565290013b9f9a31bed87b2f5e7da81"
   end
 
   def install
